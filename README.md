@@ -1,0 +1,1 @@
+Prunes stale git worktrees for DNS zone deployments listed via clipboard pipe, reporting failures on stderr with strict non-zero exit codes.
